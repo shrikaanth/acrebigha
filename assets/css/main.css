@@ -1,0 +1,272 @@
+/* Base Styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text-medium);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 80px; /* Account for fixed navbar height */
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-dark);
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+/* Container */
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-2);
+}
+
+/* Sections */
+.section-padding {
+  padding: var(--space-8) 0;
+}
+
+/* Background colors */
+.bg-light {
+  background-color: var(--color-bg-light);
+}
+
+.bg-dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-white);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-semibold);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-medium);
+}
+
+.btn-primary {
+  background-color: var(--color-secondary);
+  color: var(--color-bg-dark);
+  border-color: var(--color-secondary);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--color-secondary-dark);
+  border-color: var(--color-secondary-dark);
+  color: var(--color-bg-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+  border-color: var(--color-primary);
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary-light);
+  color: var(--color-text-white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-outline:hover, .btn-outline:focus {
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--color-text-white);
+  border-color: var(--color-text-white);
+}
+
+.btn-outline-light:hover, .btn-outline-light:focus {
+  background-color: var(--color-text-white);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Forms */
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: var(--font-weight-regular);
+  line-height: 1.5;
+  color: var(--color-text-medium);
+  background-color: var(--color-bg-white);
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-control:focus {
+  color: var(--color-text-dark);
+  background-color: var(--color-bg-white);
+  border-color: var(--color-secondary);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(213, 160, 33, 0.25);
+}
+
+/* Utils */
+.title-line {
+  width: 80px;
+  height: 3px;
+  background-color: var(--color-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.light {
+  color: var(--color-text-white);
+}
+
+.light .section-title {
+  color: var(--color-text-white);
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-md-end {
+  text-align: right;
+}
+
+@media (max-width: 767.98px) {
+  .text-md-end {
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  .section-padding {
+    padding: var(--space-5) 0;
+  }
+}
+
+/* Premium Gold Component Styles */
+.btn--primary {
+  background: var(--accent-gold);
+  color: var(--premium-charcoal);
+  border: none;
+  box-shadow: var(--elev-1);
+}
+
+.btn--primary:hover {
+  background: var(--accent-gold-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--elev-2);
+}
+
+.badge--gold {
+  background: color-mix(in srgb, var(--accent-gold) 18%, #fff);
+  color: var(--accent-gold-hover);
+  border: 1px solid var(--gold-500);
+}
+
+.hr--gold {
+  border-top: 1px solid var(--gold-700);
+  opacity: .6;
+}
+
+.card--premium {
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 22%, transparent);
+  box-shadow: var(--elev-1);
+}
+
+.card--premium:hover {
+  box-shadow: var(--elev-2);
+  transform: translateY(-2px);
+}

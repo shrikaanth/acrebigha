@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Redirect index.php to root URL
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/index\.php [NC]
+RewriteRule ^index\.php$ https://acrebigha.com/ [R=301,L]
+
+# Remove index.php from URLs
+RewriteCond %{REQUEST_URI} !^/index\.php
+RewriteRule ^index\.php/(.*)$ /$1 [R=301,L]
+</IfModule>

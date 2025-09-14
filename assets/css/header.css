@@ -1,0 +1,227 @@
+/* Navigation */
+.navbar {
+  padding: var(--space-2) 0;
+  transition: all var(--transition-medium);
+  background-color: var(--color-primary) !important;
+  box-shadow: var(--shadow-sm);
+  z-index: 1030;
+  min-height: 80px;
+}
+
+/* Force navbar background - override any Bootstrap styles */
+.navbar.navbar-expand-lg {
+  background-color: var(--color-primary) !important;
+}
+
+.navbar.fixed-top {
+  background-color: var(--color-primary) !important;
+}
+
+#mainNav {
+  background-color: var(--color-primary) !important;
+}
+
+/* Additional specificity to override Bootstrap */
+body .navbar.fixed-top {
+  background-color: var(--color-primary) !important;
+}
+
+html body .navbar#mainNav {
+  background-color: var(--color-primary) !important;
+}
+
+/* Maximum specificity override */
+html body nav.navbar.navbar-expand-lg.fixed-top#mainNav {
+  background-color: var(--color-primary) !important;
+}
+
+/* Override any potential Bootstrap navbar styles */
+.navbar.bg-transparent {
+  background-color: var(--color-primary) !important;
+}
+
+.navbar.bg-light {
+  background-color: var(--color-primary) !important;
+}
+
+.navbar.bg-white {
+  background-color: var(--color-primary) !important;
+}
+
+.navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  font-size: 1.5rem;
+  color: var(--color-text-white);
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 45px;
+  width: auto;
+  max-width: 200px;
+}
+
+.logo-text {
+  letter-spacing: 1px;
+}
+
+.navbar-nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-white);
+  margin: 0 var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--color-secondary);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--color-secondary);
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: width var(--transition-medium);
+}
+
+.nav-link:hover::after {
+  width: 70%;
+}
+
+.cta-btn {
+  background-color: var(--color-secondary);
+  color: var(--color-text-dark) !important;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 1rem !important;
+  margin-left: var(--space-2);
+}
+
+.cta-btn:hover {
+  background-color: var(--color-secondary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.cta-btn::after {
+  display: none;
+}
+
+.navbar-scrolled {
+  background-color: var(--color-primary) !important;
+  box-shadow: var(--shadow-md);
+  padding: 0.75rem 0;
+}
+
+/* Force scrolled state background */
+.navbar.navbar-scrolled {
+  background-color: var(--color-primary) !important;
+}
+
+#mainNav.navbar-scrolled {
+  background-color: var(--color-primary) !important;
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0.25rem 0.5rem;
+  display: block;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Mobile Navigation */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: var(--color-primary) !important;
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    margin-top: var(--space-2);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1020;
+  }
+  
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  
+  .nav-item {
+    width: 100%;
+  }
+  
+  .nav-link {
+    padding: var(--space-1) 0;
+    width: 100%;
+    display: block;
+  }
+  
+  .nav-link::after {
+    left: 0;
+    transform: none;
+  }
+  
+  .nav-link:hover::after {
+    width: 30%;
+  }
+  
+  .cta-btn {
+    margin-left: 0;
+    margin-top: var(--space-1);
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .navbar-toggler {
+    display: block;
+  }
+}
+
+/* Prevent any dynamic background changes */
+.navbar,
+.navbar * {
+  background-color: var(--color-primary) !important;
+}
+
+/* Ensure navbar background is always applied */
+.navbar::before,
+.navbar::after {
+  background-color: var(--color-primary) !important;
+}
+
+/* Override any potential inline styles */
+.navbar[style*="background"] {
+  background-color: var(--color-primary) !important;
+}

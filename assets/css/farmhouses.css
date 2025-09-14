@@ -1,0 +1,326 @@
+/* Hero Section */
+.farmhouse-hero-section {
+  position: relative;
+  height: 70vh;
+  min-height: 600px;
+  background-image: url('https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1');
+  background-size: cover;
+  background-position: center;
+
+}
+
+.farmhouse-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 35, 66, 0.9) 0%, rgba(10, 25, 41, 0.8) 20%);
+  color: white;
+  z-index: -20;
+}
+.hero-title{
+    color: white;
+}
+
+.hero-features {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: rgba(255, 255, 255, 0.1);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(10px);
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+}
+
+.feature-text {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Farmhouse Cards */
+.farmhouse-card {
+  background: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-medium);
+}
+
+.farmhouse-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.farmhouse-image {
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.farmhouse-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 100%);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--space-2);
+}
+
+.property-tag {
+  background: var(--color-secondary);
+  color: var(--color-text-dark);
+  padding: 0.5rem var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.farmhouse-details {
+  padding: var(--space-3);
+}
+
+.farmhouse-details h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+.location {
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-2);
+}
+
+.property-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-3);
+}
+
+.property-features li {
+  padding: 0.5rem 0;
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.property-features li:last-child {
+  border-bottom: none;
+}
+
+.price-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-3);
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+/* Amenities Section */
+.amenity-card {
+  background: var(--color-bg-white);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition: all var(--transition-medium);
+  height: 100%;
+}
+
+.amenity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.amenity-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(213, 160, 33, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-2);
+  color: var(--color-secondary);
+}
+
+.amenity-card h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+.amenity-card p {
+  color: var(--color-text-medium);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Lifestyle Section */
+.lifestyle-features {
+  margin-top: var(--space-4);
+}
+
+.lifestyle-features .feature-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-medium);
+}
+
+.lifestyle-features .feature-item:hover {
+  transform: translateX(10px);
+  box-shadow: var(--shadow-md);
+}
+
+.lifestyle-features .feature-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(213, 160, 33, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-secondary);
+  margin-right: var(--space-3);
+  flex-shrink: 0;
+}
+
+.feature-content h4 {
+  margin: 0 0 0.5rem;
+  color: var(--color-primary);
+}
+
+.feature-content p {
+  margin: 0;
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+  height: 500px;
+}
+
+.gallery-item {
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-medium);
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+}
+
+.gallery-item:first-child {
+  grid-column: 1 / -1;
+  height: 300px;
+}
+
+.gallery-item:not(:first-child) {
+  height: 200px;
+}
+
+/* CTA Section */
+.farmhouse-cta {
+  background-color: var(--color-primary);
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+  .farmhouse-hero-section {
+    height: 60vh;
+  }
+  
+  .hero-features {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  
+  .feature-item {
+    flex: 1 1 calc(50% - var(--space-2));
+  }
+  
+  .gallery-grid {
+    height: 400px;
+  }
+  
+  .gallery-item:first-child {
+    height: 250px;
+  }
+  
+  .gallery-item:not(:first-child) {
+    height: 150px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .farmhouse-hero-section {
+    height: auto;
+    padding: var(--space-8) 0;
+  }
+  
+  .hero-features {
+    flex-direction: column;
+  }
+  
+  .feature-item {
+    width: 100%;
+  }
+  
+  .gallery-grid {
+    height: auto;
+    grid-template-columns: 1fr;
+  }
+  
+  .gallery-item,
+  .gallery-item:first-child,
+  .gallery-item:not(:first-child) {
+    height: 200px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .price-info {
+    flex-direction: column;
+    gap: var(--space-2);
+    align-items: flex-start;
+  }
+  
+  .lifestyle-features .feature-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .lifestyle-features .feature-icon {
+    margin: 0 0 var(--space-2);
+  }
+}

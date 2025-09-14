@@ -1,0 +1,371 @@
+/* Legacy Section */
+.legacy-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.section-heading {
+  margin-bottom: var(--space-4);
+}
+
+.section-title {
+  font-weight: var(--font-weight-bold);
+  position: relative;
+  margin-bottom: var(--space-2);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-medium);
+}
+
+.section-text {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-3);
+}
+
+
+.legacy-image-grid {
+  position: relative;
+  height: 450px;
+  display: grid;
+  grid-template-columns: 1.618fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.legacy-img {
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.lg-img {
+  grid-row: 1 / span 2;
+  background-image: url('https://media.istockphoto.com/id/1295925635/photo/hong-kong-central-district-skyscrapers.jpg?s=612x612&w=0&k=20&c=SdWN-k-hajMSr9YEsf6_TEc0rXKc0XIjpdA7llQCjNs=');
+}
+
+.sm-img-1 {
+  background-image: url('https://vishwakrealty.com/assets/naiducars.png');
+}
+
+.sm-img-2 {
+  background-image: url('https://images.pexels.com/photos/2476632/pexels-photo-2476632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+}
+
+/* Track Record Section */
+.track-record-section {
+  background-color: var(--color-bg-white);
+  position: relative;
+}
+
+.record-card {
+  background-color: var(--color-bg-white);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  height: 100%;
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.record-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.record-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgba(213, 160, 33, 0.1);
+  color: var(--color-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.record-number {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-1);
+  line-height: 1;
+}
+
+.record-text {
+  font-size: 1rem;
+  color: var(--color-text-medium);
+  margin-bottom: 0;
+}
+
+.upcoming-text {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  font-size: 1.1rem;
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-secondary);
+  display: inline-block;
+}
+
+/* Why Us Section */
+.why-us-section {
+  position: relative;
+}
+
+.feature-card {
+  background-color: var(--color-bg-white);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  height: 100%;
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-card::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 0;
+  background-color: var(--color-secondary);
+  top: 0;
+  left: 0;
+  transition: height var(--transition-medium);
+  z-index: -1;
+}
+
+.feature-card:hover::after {
+  height: 100%;
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(10, 35, 66, 0.1);
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+  transition: all var(--transition-medium);
+}
+
+.feature-card:hover .feature-icon {
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-1);
+}
+
+.feature-text {
+  font-size: 0.95rem;
+  color: var(--color-text-medium);
+  margin-bottom: 0;
+}
+
+/* Projects Section */
+.projects-section {
+  background-color: var(--color-bg-white);
+  position: relative;
+}
+
+.project-card {
+  background-color: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  height: 100%;
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.project-img {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.project-img-1 {
+  background-image: url('https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+}
+
+.project-img-2 {
+  background-image: url('https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+}
+
+.project-img-3 {
+  background-image: url('https://vishwakrealty.com/prestige-india/the-prestige-city-bangalore.webp');
+}
+
+.project-img-4 {
+  background-image: url('https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+}
+
+.project-category {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  background-color: var(--color-secondary);
+  color: var(--color-text-dark);
+  padding: 0.4rem var(--space-1);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.project-content {
+  padding: var(--space-3);
+}
+
+.project-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-location {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin-bottom: var(--space-2);
+}
+
+.project-link {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.project-link .arrow {
+  transition: transform var(--transition-fast);
+  margin-left: 4px;
+}
+
+.project-link:hover .arrow {
+  transform: translateX(4px);
+}
+
+/* Vision Section */
+.vision-section {
+  position: relative;
+}
+
+.vision-content {
+  position: relative;
+}
+
+.partner-logos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+.partner-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.partner-logo {
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-white);
+  font-size: 1.5rem;
+  transition: all var(--transition-medium);
+}
+
+.partner-logo:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: var(--color-bg-white);
+  position: relative;
+}
+
+.contact-info {
+  margin-top: var(--space-4);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--space-2);
+}
+
+.info-item svg {
+  margin-right: var(--space-2);
+  color: var(--color-primary);
+}
+
+.contact-form-wrapper {
+  background-color: var(--color-bg-white);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+/* Site Visit Section */
+.site-visit-section {
+  position: relative;
+}
+
+.site-visit-cta {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 991.98px) {
+  .legacy-image-grid {
+    height: 350px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .legacy-image-grid {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .lg-img {
+    height: 300px;
+  }
+  
+  .sm-img-1, .sm-img-2 {
+    height: 180px;
+  }
+  
+  .partner-logos {
+    margin-top: var(--space-4);
+  }
+}

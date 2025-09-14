@@ -1,0 +1,69 @@
+# Secure Visitor Tracking - Hide from direct access
+# Rename this file to .htaccess in your tracking directory
+
+# Deny direct access to tracking files
+<Files "visitor_tracker.php">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+    Allow from ::1
+</Files>
+
+<Files "visitor_tracking.js">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+    Allow from ::1
+</Files>
+
+<Files "include_visitor_tracking.php">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+    Allow from ::1
+</Files>
+
+<Files "visitor_dashboard.php">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+    Allow from ::1
+</Files>
+
+<Files "setup_visitor_tracking.php">
+    Order Deny,Allow
+    Deny from all
+    Allow from 127.0.0.1
+    Allow from ::1
+</Files>
+
+# Hide tracking files from directory listings
+IndexIgnore visitor_tracker.php
+IndexIgnore visitor_tracking.js
+IndexIgnore include_visitor_tracking.php
+IndexIgnore visitor_dashboard.php
+IndexIgnore setup_visitor_tracking.php
+IndexIgnore cookie_consent.php
+
+# Prevent access to sensitive files
+<FilesMatch "\.(log|sql|bak|backup)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Disable server signature
+ServerSignature Off
+
+# Hide PHP version
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+</IfModule>

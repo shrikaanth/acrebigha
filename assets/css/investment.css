@@ -1,0 +1,325 @@
+/* Hero Section */
+.investment-hero-section {
+  position: relative;
+  height: 70vh;
+  min-height: 600px;
+  background-image: url('https://images.pexels.com/photos/280221/pexels-photo-280221.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1');
+  background-size: cover;
+  background-position: center;
+  color: var(--color-text-white);
+}
+
+.investment-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 35, 66, 0.9) 0%, rgba(10, 25, 41, 0.8) 100%);
+}
+
+.hero-stats {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.stat-item {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(10px);
+}
+
+.stat-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-secondary);
+  line-height: 1;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 0.5rem;
+}
+
+/* Investment Cards */
+.investment-card {
+  background: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-medium);
+}
+
+.investment-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.investment-image {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.investment-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 100%);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--space-2);
+}
+
+.investment-tag {
+  background: var(--color-secondary);
+  color: var(--color-text-dark);
+  padding: 0.5rem var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.investment-details {
+  padding: var(--space-3);
+}
+
+.investment-details h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+.location {
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-2);
+}
+
+.investment-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-3);
+}
+
+.investment-features li {
+  padding: 0.5rem 0;
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.investment-features li:last-child {
+  border-bottom: none;
+}
+
+/* Why Invest Section */
+.benefits-list {
+  margin-top: var(--space-4);
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-medium);
+}
+
+.benefit-item:hover {
+  transform: translateX(10px);
+  box-shadow: var(--shadow-md);
+}
+
+.benefit-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(213, 160, 33, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-secondary);
+  margin-right: var(--space-3);
+  flex-shrink: 0;
+}
+
+.benefit-content h4 {
+  margin: 0 0 0.5rem;
+  color: var(--color-primary);
+}
+
+.benefit-content p {
+  margin: 0;
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+}
+
+/* Investment Graph */
+.investment-graph {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.graph-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 35, 66, 0.8) 0%, rgba(10, 25, 41, 0.7) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graph-stat {
+  text-align: center;
+  color: var(--color-text-white);
+}
+
+.stat-number {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  color: var(--color-secondary);
+}
+
+.stat-text {
+  display: block;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Investment Process */
+.process-timeline {
+  position: relative;
+  padding: var(--space-4) 0;
+}
+
+.process-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--color-secondary);
+}
+
+.process-step {
+  position: relative;
+  margin-bottom: var(--space-4);
+  padding-left: 60px;
+}
+
+.step-number {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--color-secondary);
+  color: var(--color-text-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+}
+
+.step-content {
+  background: var(--color-bg-white);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.step-content h4 {
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.step-content p {
+  color: var(--color-text-medium);
+  margin: 0;
+}
+
+/* CTA Section */
+.investment-cta {
+  background-color: var(--color-primary);
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+  .investment-hero-section {
+    height: 60vh;
+  }
+  
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  
+  .stat-item {
+    flex: 1 1 calc(33.333% - var(--space-2));
+  }
+  
+  .stat-value {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .investment-hero-section {
+    height: auto;
+    padding: var(--space-8) 0;
+  }
+  
+  .hero-stats {
+    flex-direction: column;
+  }
+  
+  .stat-item {
+    width: 100%;
+  }
+  
+  .process-timeline::before {
+    left: 20px;
+  }
+  
+  .process-step {
+    padding-left: 50px;
+  }
+  
+  .step-number {
+    left: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .benefit-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .benefit-icon {
+    margin: 0 0 var(--space-2);
+  }
+}
